@@ -1,0 +1,6 @@
+Hello, this is a sample input file.
+This file is used to test Node.js file operations.
+You can read from it, write to it, or copy it.
+
+Node.js is awesome!
+Keep learning and building!
